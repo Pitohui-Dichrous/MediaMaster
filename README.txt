@@ -1,4 +1,5 @@
-映序 / MediaMaster 1.3.0
+历史版本说明：映序 / MediaMaster 1.3.0
+当前版本、下载和安装说明见 README.md 和 安装与使用.txt。
 
 直接安装：dist/1.3.0/MediaMaster-1.3.0.apk
 GitHub下载：https://github.com/Pitohui-Dichrous/MediaMaster/releases/tag/v1.3.0
